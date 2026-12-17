@@ -6,9 +6,10 @@ import (
 
 type AuthenticateRequest struct {
 	BaseTransactionRequest
-	SCAChallengeRequest SCAChallengePreference `json:"scaChallengeRequest"`
-	ThreeRI             *ThreeRI               `json:"threeRI"`
-	ChallengeWindowSize string                 `json:"challengeWindowSize"`
+	SCAChallengeRequest        SCAChallengePreference `json:"scaChallengeRequest"`
+	SCAAuthenticationIndicator string                 `json:"scaAuthenticationIndicator,omitempty"`
+	ThreeRI                    *ThreeRI               `json:"threeRI"`
+	ChallengeWindowSize        string                 `json:"challengeWindowSize"`
 }
 
 type AuthenticateResponse struct {
